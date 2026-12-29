@@ -3,28 +3,28 @@
 class Drift < Formula
   desc "CLI for Drift — the European serverless platform"
   homepage "https://ondrift.eu"
-  version "0.124.0"
+  version "0.125.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ondrift/cloud/releases/download/cli%2Fv0.124.0/drift_v0.124.0_darwin_arm64.tar.gz"
-      sha256 "9577ad2b618b317519e8d2e48356d5adaa222ed74fb5ef9111aaf180ab2e5ecd"
+      url "https://github.com/ondrift/cloud/releases/download/cli%2Fv0.125.0/drift_v0.125.0_darwin_arm64.tar.gz"
+      sha256 "6c35a2e2239e54861ca93c5c1b00c43e24a620c6a8a51e6280b7df79094aaa54"
     end
     on_intel do
-      url "https://github.com/ondrift/cloud/releases/download/cli%2Fv0.124.0/drift_v0.124.0_darwin_amd64.tar.gz"
-      sha256 "5a752e6f350e87fd955f049c4cb295fb86edee5c50f2bc13aff695f9ee340c3c"
+      url "https://github.com/ondrift/cloud/releases/download/cli%2Fv0.125.0/drift_v0.125.0_darwin_amd64.tar.gz"
+      sha256 "c13de9dd0f9ae2291e0ace69453ce7b28082f93d763cec08b59939aac8dc75ec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ondrift/cloud/releases/download/cli%2Fv0.124.0/drift_v0.124.0_linux_arm64.tar.gz"
-      sha256 "fb84e7bdc68f15bac7577a1dbed926e026e53878222f88384ac2ad65ccb6fecd"
+      url "https://github.com/ondrift/cloud/releases/download/cli%2Fv0.125.0/drift_v0.125.0_linux_arm64.tar.gz"
+      sha256 "59c9a06c4b622b3d1e187a97b7a13f91059632821639acfc3ecddbcb6e7d6722"
     end
     on_intel do
-      url "https://github.com/ondrift/cloud/releases/download/cli%2Fv0.124.0/drift_v0.124.0_linux_amd64.tar.gz"
-      sha256 "9f68f51a20e046ef0b8b22dd72c56707b12825f84c10823b9eb97e250766d31c"
+      url "https://github.com/ondrift/cloud/releases/download/cli%2Fv0.125.0/drift_v0.125.0_linux_amd64.tar.gz"
+      sha256 "f11c8ef9c420408cb61b90a0de4be8ae9c8557065d947b71ab0fe51a52bcc657"
     end
   end
 
@@ -33,6 +33,6 @@ class Drift < Formula
   end
 
   test do
-    assert_match "drift v0.124.0", shell_output("#{bin}/drift --version")
+    assert_match "drift v0.125.0", shell_output("#{bin}/drift --version")
   end
 end
